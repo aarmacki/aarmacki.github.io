@@ -91,15 +91,15 @@ redirect_from:
   </div>
   <section class="h-section" aria-labelledby="interests-title">
     <div class="h-head"><h2 id="interests-title">Research Interests</h2></div>
-    <p class="h-section-desc">My research spans stochastic optimization, machine learning, and multi-agent systems. I seek to understand what performance guarantees are achievable in learning systems under challenges such as heavy-tailed noise, data heterogeneity, and communication constraints, and how to design algorithms that attain these guarantees. I pursue this agenda in two main directions:</p>
+    <p class="h-section-desc">My research spans stochastic optimization, machine learning, and multi-agent systems. I seek to understand what performance guarantees are achievable in learning systems under challenges such as heavy-tailed noise, data heterogeneity, and communication constraints, and how to design algorithms that attain these guarantees. Specifically, I focus on two important aspects:</p>
     <div class="h-topics">
       <article class="h-topic">
-        <h3>Robust and reliable stochastic optimization</h3>
-        <p>Understanding and improving the performance of stochastic optimization methods beyond classical noise assumptions, with an emphasis on robustness and individual-run reliability.</p>
+        <h3>Reliability</h3>
+        <p>Understanding and improving the performance of stochastic optimization methods beyond classical noise assumptions, with an emphasis on robustness and individual-run guarantees.</p>
       </article>
       <article class="h-topic">
-        <h3>Collaborative learning over heterogeneous networks</h3>
-        <p>Understanding the benefits and limitations of collaboration among learning agents in the presence of data heterogeneity, communication constraints, and decentralized information exchange.</p>
+        <h3>Efficiency</h3>
+        <p>Understanding how collaboration can enable efficient utilization of distributed data and computational resources among learning agents in the presence of data heterogeneity, and communication constraints.</p>
       </article>
     </div>
     <p class="h-explore">For more details, visit my <a href="/research/">Research page →</a> or feel free to <a href="mailto:aleksandar.armacki@epfl.ch">get in touch</a>.</p>
