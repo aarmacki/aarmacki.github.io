@@ -50,7 +50,7 @@ author_profile: true
 <div class="research-refresh">
  <p class="rs-lead">My research is motivated by the following fundamental question:</p>
  <div class="rs-question">What performance guarantees are achievable in learning systems under the challenges encountered in practice, and how can we design algorithms that attain these guarantees?</div>
- <p class="rs-follow">To answer this question, I aim to identify and exploit structural properties of the underlying problem, which may arise from stochastic dynamics of training or statistical properties of the data. I have pursued this agenda in studying two important aspects of training learning systems: reliability and efficiency.</p>
+ <p class="rs-follow">To answer this question, I aim to identify and exploit structural properties of the underlying problem, which may arise from stochastic dynamics of training or statistical properties of the data. I have pursued this agenda in studying two important aspects of training modern learning systems: reliability and efficiency.</p>
 <section class="rs-section" aria-labelledby="rs-heading-0"><div class="rs-head"><h2 id="rs-heading-0">Reliable Training</h2></div><div class="rs-cards">
 <article class="rs-card">
   <div class="rs-card-head"><img class="rs-icon" src="/icons/heavy-tails.png" alt="" loading="lazy"><h3>Robust Optimization under Heavy-Tailed Noise</h3></div>
@@ -60,12 +60,12 @@ author_profile: true
 </article>
 <article class="rs-card">
   <div class="rs-card-head"><img class="rs-icon" src="/icons/reliable.png" alt="" loading="lazy"><h3>Long-Term Reliability of SGD-based Methods</h3></div>
-  <p class="rs-desc">Characterizing the long-term decay of the probability of failing to reach the training objective in non-convex optimization.</p><div class="rs-rule" aria-hidden="true"></div>
+  <p class="rs-desc">Characterizing the decay rate of the probability of failing to reach the training objective in non-convex optimization over long training horizons.</p><div class="rs-rule" aria-hidden="true"></div>
   <p class="rs-label">Key results</p><ul class="rs-results"><li>Exponentially decaying tail probability</li><li>Order-of-magnitude faster decay rates</li><li>Nearly matching lower bounds</li></ul>
   <div class="rs-pubs"><span class="rs-pubs-label">Representative publication:</span><a class="rs-ref" href="/publications/#C1">[C1]</a></div>
 </article>
 </div></section>
-<section class="rs-section" aria-labelledby="rs-heading-1"><div class="rs-head"><h2 id="rs-heading-1">Collaborative Learning over Heterogeneous Networks</h2></div><div class="rs-cards">
+<section class="rs-section" aria-labelledby="rs-heading-1"><div class="rs-head"><h2 id="rs-heading-1">Efficient Distributed Training</h2></div><div class="rs-cards">
 <article class="rs-card">
   <div class="rs-card-head"><img class="rs-icon" src="/icons/heterogeneous.png" alt="" loading="lazy"><h3>Personalized Learning under Structured Heterogeneity</h3></div>
   <p class="rs-desc">Leveraging the clustered structure of data heterogeneity to achieve statistically optimal personalized learning with minimal communication.</p><div class="rs-rule" aria-hidden="true"></div>
