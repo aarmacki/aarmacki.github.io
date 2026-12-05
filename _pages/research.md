@@ -60,7 +60,7 @@ author_profile: true
 </article>
 <article class="rs-card">
   <div class="rs-card-head"><img class="rs-icon" src="/icons/reliable.png" alt="" loading="lazy"><h3>Long-Term Reliability of SGD-based Methods</h3></div>
-  <p class="rs-desc">Characterizing the decay rate of the probability of failing to reach the training objective in non-convex optimization over long training horizons.</p><div class="rs-rule" aria-hidden="true"></div>
+  <p class="rs-desc">Characterizing how quickly the probability of failing to achieve the training objective decreases over long training horizons in nonconvex optimization.</p><div class="rs-rule" aria-hidden="true"></div>
   <p class="rs-label">Key results</p><ul class="rs-results"><li>Exponentially decaying tail probability</li><li>Order-of-magnitude faster decay rates</li><li>Nearly matching lower bounds</li></ul>
   <div class="rs-pubs"><span class="rs-pubs-label">Representative publication:</span><a class="rs-ref" href="/publications/#C1">[C1]</a></div>
 </article>
@@ -74,11 +74,11 @@ author_profile: true
 </article>
 <article class="rs-card">
   <div class="rs-card-head"><img class="rs-icon" src="/icons/decentralized.png" alt="" loading="lazy"><h3>Reliable Optimization over Decentralized Networks</h3></div>
-  <p class="rs-desc">Establishing convergence guarantees and collaboration benefits for individual training runs in decentralized learning, including under heavy-tailed noise.</p><div class="rs-rule" aria-hidden="true"></div>
+  <p class="rs-desc">Showing that decentralized learning can efficiently leverage distributed data and computation to achieve strong convergence guarantees and collaboration benefits for individual training runs.</p><div class="rs-rule" aria-hidden="true"></div>
   <p class="rs-label">Key results</p><ul class="rs-results"><li>Optimal rates for decentralized SGD and gradient tracking under light-tailed noise</li><li>Optimal rates for clipped DSGD under heavy-tailed noise</li><li>Linear speed-up in the number of agents for individual training runs</li></ul>
   <div class="rs-pubs"><span class="rs-pubs-label">Representative publications:</span><a class="rs-ref" href="/publications/#C2">[C2]</a><a class="rs-ref" href="/publications/#P1">[P1]</a><a class="rs-ref" href="/publications/#P3">[P3]</a></div>
 </article>
 </div></section>
 <section class="rs-section" aria-labelledby="rs-vision-heading"><div class="rs-head"><h2 id="rs-vision-heading">Research Vision and Impact</h2></div>
-<p class="rs-vision">These directions contribute to my long-term vision of developing theoretical foundations for efficient and reliable learning systems in which intelligent agents can adapt to their environment and autonomously decide when and with whom to collaborate. Beyond theoretical advances, my research aims to make learning systems more resource-efficient and dependable, and potentially more accessible, especially in resource-constrained environments.</p></section>
+<p class="rs-vision">These directions contribute to my long-term vision of developing theoretical foundations for efficient and reliable learning systems of intelligent agents that can adapt to their environment, autonomously decide when and with whom to collaborate, and can engage in collaboration not only during training, but also at inference time. Beyond theoretical advances, my research aims to make learning systems more resource-efficient and dependable, and potentially more accessible, especially in resource-constrained environments.</p></section>
 </div>
