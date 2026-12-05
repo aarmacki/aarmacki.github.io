@@ -26,6 +26,7 @@ redirect_from:
 .home-refresh .h-topics { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: .85rem; }
 .home-refresh .h-topic { position: relative; border: 1px solid #e0e8ef; border-radius: 12px; padding: 1.1rem 1.1rem 1.15rem; background: linear-gradient(145deg, #f9fbfd, #fff 58%); box-shadow: 0 3px 14px rgba(33, 57, 78, .035); transition: box-shadow .2s ease, transform .2s ease, border-color .2s ease; }
 
+  
 .home-refresh .h-topic:hover { box-shadow: 0 8px 22px rgba(33, 57, 78, .085); transform: translateY(-2px); border-color: #ccdfeb; }
 .home-refresh .h-topic h3 { color:#294b64; font-size:1.06rem; line-height:1.38; margin:0 0 .65rem; font-weight:710; }
 .home-refresh .h-topic p { color:#526879; font-size:.84rem; line-height:1.7; margin:0; }
