@@ -111,7 +111,7 @@ redirect_from:
 <article class="h-event">
   <div class="h-date"><span class="h-month">December</span><span class="h-year">2026</span></div>
   <div class="h-update"><div class="h-update-top"><span class="h-pill">Invited Talks</span></div>
-   <a class="h-paper">Invited talks at ShanghaiTech and Westlake University</a><p>I will be visiting the Institute of Mathematical Sciences (IMS) at ShanghaiTech University and the Institute for Theoretical Sciences (ITS) at Westlake University. I will give invited talks on enhancing the reliability and efficiency of learning systems at the IMS Young Scholars Forum on 13. December and at ITS on 14. December. If you are interested in meeting or discussing research during my visit, feel free to reach out!</p>
+   <a class="h-paper">Invited talks at ShanghaiTech and Westlake University</a><p>I will be visiting the Institute of Mathematical Sciences (IMS) at ShanghaiTech University and the Institute for Theoretical Sciences (ITS) at Westlake University. I will give talks on enhancing reliability and efficiency of learning systems at the IMS Young Scholars Forum on 13. December and at ITS on 14. December. If you are interested in meeting or discussing research during my visit, feel free to reach out!</p>
   </div>
 </article>
 <article class="h-event">

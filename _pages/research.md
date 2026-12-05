@@ -50,17 +50,17 @@ author_profile: true
 <div class="research-refresh">
  <p class="rs-lead">My research is motivated by the following fundamental question:</p>
  <div class="rs-question">What performance guarantees are achievable in learning systems under the challenges encountered in practice, and how can we design algorithms that attain these guarantees?</div>
- <p class="rs-follow">To answer this question, I aim to identify and exploit structural properties of the underlying problem, which may arise from stochastic dynamics of training or statistical properties of the data. I have pursued this agenda in two directions: robust and reliable stochastic optimization and collaborative learning over heterogeneous networks.</p>
-<section class="rs-section" aria-labelledby="rs-heading-0"><div class="rs-head"><h2 id="rs-heading-0">Robust and Reliable Stochastic Optimization</h2></div><div class="rs-cards">
+ <p class="rs-follow">To answer this question, I aim to identify and exploit structural properties of the underlying problem, which may arise from stochastic dynamics of training or statistical properties of the data. I have pursued this agenda in studying two important aspects of training learning systems: reliability and efficiency.</p>
+<section class="rs-section" aria-labelledby="rs-heading-0"><div class="rs-head"><h2 id="rs-heading-0">Reliable Training</h2></div><div class="rs-cards">
 <article class="rs-card">
   <div class="rs-card-head"><img class="rs-icon" src="/icons/heavy-tails.png" alt="" loading="lazy"><h3>Robust Optimization under Heavy-Tailed Noise</h3></div>
-  <p class="rs-desc">Exploiting the interplay of noise symmetry and nonlinear gradient transformations to establish convergence guarantees beyond classical moment assumptions.</p><div class="rs-rule" aria-hidden="true"></div>
+  <p class="rs-desc">Exploiting the interplay of noise symmetry and nonlinear gradient transformations to establish convergence guarantees beyond classical noise moment assumptions.</p><div class="rs-rule" aria-hidden="true"></div>
   <p class="rs-label">Key results</p><ul class="rs-results"><li>Unified framework for nonlinear SGD</li><li>Moment-independent guarantees</li><li>Novel symmetrization-based methods</li></ul>
   <div class="rs-pubs"><span class="rs-pubs-label">Representative publications:</span><a class="rs-ref" href="/publications/#J1">[J1]</a><a class="rs-ref" href="/publications/#J2">[J2]</a><a class="rs-ref" href="/publications/#C4">[C4]</a></div>
 </article>
 <article class="rs-card">
   <div class="rs-card-head"><img class="rs-icon" src="/icons/reliable.png" alt="" loading="lazy"><h3>Long-Term Reliability of SGD-based Methods</h3></div>
-  <p class="rs-desc">Characterizing the long-term decay of the probability of failing to reach a target accuracy during training in non-convex optimization.</p><div class="rs-rule" aria-hidden="true"></div>
+  <p class="rs-desc">Characterizing the long-term decay of the probability of failing to reach the training objective in non-convex optimization.</p><div class="rs-rule" aria-hidden="true"></div>
   <p class="rs-label">Key results</p><ul class="rs-results"><li>Exponentially decaying tail probability</li><li>Order-of-magnitude faster decay rates</li><li>Nearly matching lower bounds</li></ul>
   <div class="rs-pubs"><span class="rs-pubs-label">Representative publication:</span><a class="rs-ref" href="/publications/#C1">[C1]</a></div>
 </article>
