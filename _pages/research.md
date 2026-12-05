@@ -75,7 +75,7 @@ author_profile: true
 <article class="rs-card">
   <div class="rs-card-head"><img class="rs-icon" src="/icons/decentralized.png" alt="" loading="lazy"><h3>Reliable Optimization over Decentralized Networks</h3></div>
   <p class="rs-desc">Showing that decentralized learning can efficiently leverage distributed data and computation to achieve strong guarantees and collaboration benefits for individual training runs.</p><div class="rs-rule" aria-hidden="true"></div>
-  <p class="rs-label">Key results</p><ul class="rs-results"><li>Optimal convergence rates for decentralized SGD and gradient tracking under light-tailed noise</li><li>Optimal rates for clipped DSGD under heavy-tailed noise</li><li>Linear speed-up in the number of agents for individual training runs</li></ul>
+  <p class="rs-label">Key results</p><ul class="rs-results"><li>Optimal convergence rates for decentralized SGD and gradient tracking under light-tailed noise</li><li>Optimal rates for clipped DSGD under heavy-tailed noise</li><li>Linear speed-up in the number of agents across different noise regimes and algorithms</li></ul>
   <div class="rs-pubs"><span class="rs-pubs-label">Representative publications:</span><a class="rs-ref" href="/publications/#C2">[C2]</a><a class="rs-ref" href="/publications/#P1">[P1]</a><a class="rs-ref" href="/publications/#P3">[P3]</a></div>
 </article>
 </div></section>
