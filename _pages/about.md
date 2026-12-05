@@ -138,15 +138,15 @@ redirect_from:
    <a class="h-paper" href="https://proceedings.mlr.press/v306/armacki26a.html" target="_blank" rel="noopener noreferrer">High-Probability Convergence Guarantees of Decentralized SGD ↗</a><p>Our paper was accepted for publication at the 43rd International Conference on Machine Learning (ICML).</p>
   </div>
 </article>
+</div>
+    <details class="h-older"><summary>See older news</summary>
+      <div class="h-timeline">
 <article class="h-event">
   <div class="h-date"><span class="h-month">April</span><span class="h-year">2026</span></div>
   <div class="h-update"><div class="h-update-top"><span class="h-pill">Preprint</span></div>
    <a class="h-paper" href="https://arxiv.org/abs/2605.00281" target="_blank" rel="noopener noreferrer">High-Probability Convergence in Decentralized Stochastic Optimization with Gradient Tracking ↗</a><p>A new preprint is out.</p>
   </div>
 </article>
-</div>
-    <details class="h-older"><summary>See older news</summary>
-      <div class="h-timeline">
 <article class="h-event">
   <div class="h-date"><span class="h-month">March</span><span class="h-year">2026</span></div>
   <div class="h-update"><div class="h-update-top"><span class="h-pill">IEEE TIT</span></div>
