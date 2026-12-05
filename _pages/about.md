@@ -92,7 +92,7 @@ redirect_from:
   </div>
   <section class="h-section" aria-labelledby="interests-title">
     <div class="h-head"><h2 id="interests-title">Research Interests</h2></div>
-    <p class="h-section-desc">My research spans stochastic optimization, machine learning, and multi-agent systems. I seek to understand what performance guarantees are achievable in learning systems under challenges such as heavy-tailed noise, data heterogeneity, and communication constraints, and how to design algorithms that attain these guarantees. Specifically, I focus on two important aspects:</p>
+    <p class="h-section-desc">My research spans stochastic optimization, machine learning, and multi-agent systems. I seek to understand what performance guarantees are achievable in learning systems under challenges such as heavy-tailed noise, data heterogeneity, and communication constraints, and how to design algorithms that attain these guarantees. Specifically, I focus on two important aspects of training:</p>
     <div class="h-topics">
       <article class="h-topic">
         <h3>Reliability</h3>
@@ -100,7 +100,7 @@ redirect_from:
       </article>
       <article class="h-topic">
         <h3>Efficiency</h3>
-        <p>Understanding how collaboration can enable efficient utilization of distributed data and computational resources among learning agents in the presence of data heterogeneity, and communication constraints.</p>
+        <p>Understanding how collaboration can enable efficient utilization of distributed data and computational resources among learning agents in the presence of data heterogeneity and communication constraints.</p>
       </article>
     </div>
     <p class="h-explore">For more details, visit my <a href="/research/">Research page →</a> or feel free to <a href="mailto:aleksandar.armacki@epfl.ch">get in touch</a>.</p>
@@ -108,6 +108,11 @@ redirect_from:
   <section class="h-section" aria-labelledby="news-title">
     <div class="h-news-head"><div class="h-head"><h2 id="news-title">News</h2></div><small>Recent updates</small></div>
     <div class="h-timeline">
+<article class="h-event">
+  <div class="h-date"><span class="h-month">December</span><span class="h-year">2026</span></div>
+  <div class="h-update"><div class="h-update-top"><span class="h-pill">Invited Talks</span></div>
+   <a class="h-paper">Invited talks at ShanghaiTech and Westlake University</a><p>I will be visiting the Institute of Mathematical Sciences (IMS) at ShanghaiTech University and the Institute for Theoretical Sciences (ITS) at Westlake University. I will give invited talks on enhancing the reliability and efficiency of learning systems at the IMS Young Scholars Forum on 13. December and at ITS on 14. December. If you are interested in meeting or discussing research during my visit, feel free to reach out!</p>
+  </div>
 <article class="h-event">
   <div class="h-date"><span class="h-month">October</span><span class="h-year">2026</span></div>
   <div class="h-update"><div class="h-update-top"><span class="h-pill">Preprint</span></div>
